@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELR Portfolio – Gouse M Mohammad</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans">
+  <!-- Menu Bar -->
+  <header class="bg-blue-900 text-white sticky top-0 z-50 shadow">
+    <div class="max-w-full mx-auto px-6 py-4 text-center">
+      <h1 class="text-lg font-bold mb-4">ELR Portfolio – Gouse M Mohammad</h1>
+      <nav class="flex flex-wrap justify-center gap-4 text-sm">
+        <a href="#home" class="hover:underline">Home</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#milestones" class="hover:underline">Milestones</a>
+        <a href="#timeline" class="hover:underline">Timeline</a>
+        <a href="#systemthinkingtoolkit" class="hover:underline">System Thinking Toolkit</a>
+        <a href="#engineeringdecisionexample" class="hover:underline">Engineering Decision Example</a>
+        <a href="#leadershipcommunicationstylestatement" class="hover:underline">Leadership Communication Style</a>
+        <a href="#teammeetingagenda" class="hover:underline">Team Meeting Agenda</a>
+        <a href="#teamfeedbackform" class="hover:underline">Team Feedback</a>
+        <a href="#performancereviewcoaching" class="hover:underline">Performance Review Coaching</a>
+        <a href="#careeradvancementplan" class="hover:underline">Career Advancement Plan</a>
+        <a href="#self-asessment&reflectionform" class="hover:underline">Self-Assessment & Reflection</a>
+        <a href="#mockperformanceevaluationtemplate" class="hover:underline">Performance Evaluation</a>
+        <a href="#ethicaldilemmaresponse" class="hover:underline">Ethical Dilemma Response</a>
+        <a href="#engineeringleadershipcodeofethics" class="hover:underline">Engineering Leadership Code of Ethics</a>
+        <a href="#culturaladaptationreflection" class="hover:underline">Cultural Adaptation Reflection</a>
+        <a href="#outcome" class="hover:underline">Outcome</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+
+  <main class="max-w-5xl mx-auto px-6 py-10 space-y-16">
+    <section id="home" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-3xl font-semibold mb-2">Welcome</h2>
+      <p class="text-lg">This portfolio represents my leadership transformation, showcasing both technical depth and
+        leadership readiness in engineering.</p>
+    </section>
+
+    <section id="about" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">About Me</h2>
+      <p>I am a graduate student in Engineering Management with prior experience in CNC programming, SAP, and mechanical
+        design. My ambition is to lead engineering teams strategically in manufacturing and industrial sectors.</p>
+    </section>
+
+    <section id="milestones" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">Project Milestones</h2>
+      <ol class="list-decimal ml-5 mt-2 space-y-1">
+        <li><strong>Milestone 1:</strong> Leadership Vision & Technical Identity (Weeks 1–3)</li>
+        <li><strong>Milestone 2:</strong> Skills Integration & Website Development (Weeks 4–10)</li>
+        <li><strong>Milestone 3:</strong> Finalization, Visual Portfolio & Presentation (Weeks 11–15)</li>
+      </ol>
+    </section>
+
+    <section id="timeline" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-4">Project Timeline (Gantt Chart)</h2>
+      <p>This Gantt chart outlines the 15-week project plan, including milestones and deliverables.</p>
+      <img src="assets/images/Gantt-chart.png" alt="Gantt Chart" class="mt-4 w-full rounded border">
+      <a href="assets/docs/Gantt_Chart_ELRP.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Gantt Chart (PDF)
+      </a>
+      <a href="assets/docs/Gantt Chart - ELRP.xlsx" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Gantt Chart (Excel)
+      </a>
+    </section>
+
+    <section id="systemthinkingtoolkit" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-4">System Thinking Toolkit</h2>
+      <p>This provides the System Thinking toolkit for better understanding of complex organizational dynamics.</p>
+
+      <div class="flex gap-4 mb-4">
+        <button onclick="showImage('img1')" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">Project
+          Delays vs Resource Allocation</button>
+        <button onclick="showImage('img2')" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">Team
+          Morale vs Workload Distribution</button>
+        <button onclick="showImage('img3')" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">Quality
+          Control vs Deadline Pressure</button>
+      </div>
+
+      <div id="img1" class="diagram-section">
+        <div class="diagram-placeholder">Project Delays vs Resource Allocation</div>
+        <img src="assets/images/PDvsRA.png" class="mt-4 w-full rounded border">
+        <p>
+          Emphasizing two feedback loops, the graphic illustrates a complex interplay between project delays and
+          resource allocation in a system. Reallocating resources to the delayed project helps balance the loop,
+          specifically the Problem Solving Loop (B1), which lowers delays. On the other hand, the Resource Shifting Loop
+          (R1) is a reinforcing loop that generates systemic instability: reallocating resources from other projects
+          results in delays for those projects, therefore raising the whole portfolio risk and extending delays.
+          Reallocating resources fixes a temporary issue but causes fresh delays elsewhere, hence fostering a cycle of
+          increasing project instability (Senge, 2006). Here, a systems thinking approach is essential, as conventional
+          linear thinking would overlook the cascading impacts and focus solely on addressing the immediate project
+          delay. Systems thinking helps leaders understand how actions are interconnected and how feedback loops operate
+          especially how one problem can exacerbate another (Sterman, 2000). It offers a whole view that inhibits
+          compartmentalized decision-making and advances long-term, sustainable solutions (Meadows, 2008). Especially in
+          project and portfolio management, systems thinking helps prevent the "firefighting" trap in real-world
+          leadership when resources are constantly shifted reactively. Instead, it promotes creating structural answers
+          to boost adaptability, including reframing project scopes, enhancing resource capacity, or funding
+          cross-functional training. Systems thinkers help leaders navigate complexity, mitigate unexpected
+          consequences, and foster organizational resilience.
+        </p>
+        <a href="assets/docs/Systems Thinking Reflection.pdf" download
+          class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+          Downloadable PDF
+        </a>
+      </div>
+
+      <div id="img2" class="diagram-section hidden">
+        <div class="diagram-placeholder">Team Morale vs Workload Distribution</div>
+        <img src="assets/images/TMvsWD.png" class="mt-4 w-full rounded border">
+        <p>
+          This causal loop diagram illustrates how workload distribution impacts team morale and, in turn, influences
+          team performance inequalities. Workload distribution causes certain team members to become overworked, which
+          increases turnover risk and contributes to burnout. People leaving or disengaging exacerbate the imbalance,
+          which in turn fuels animosity and lowers morale even further. This is the R1 reinforcing "Death Spiral Loop."
+          Conversely, good morale improves team cooperation and work quality, therefore increasing output and producing
+          a positive "Success Loop" (R2). Here, systems thinking is essential since it exposes the feedback loops
+          leaders might otherwise ignore. Systems thinking illustrates how closely variables like workload fairness,
+          morale, and production interact to produce ripple effects throughout the company, therefore transcending
+          burnout as a separate problem. Using systems thinking helps managers in real-world leadership to proactively
+          detect and balance workloads, thereby enhancing team morale and creating resilient teams that help reduce
+          burnout. Strategies include open communication, cross-training, and workload monitoring, which enable leaders
+          to interrupt destructive cycles and boost positive ones. Understanding the system as a whole allows leaders to
+          make informed, long-lasting decisions that advance both organizational effectiveness and employee well-being.
+        </p>
+      </div>
+
+      <div id="img3" class="diagram-section hidden">
+        <div class="diagram-placeholder">Quality Control vs Deadline Pressure</div>
+        <img src="assets/images/QCvsDP.png" class="mt-4 w-full rounded border">
+        <p>
+          The conflict between keeping quality control and satisfying strict project timelines is shown in this causal
+          loop diagram. Teams under great deadline pressure suffer and may turn to short cuts, therefore compromising
+          the quality of goods or services. Later discovery of flaws results from this, which causes rework and wastes
+          of precious time. The "Pressure-Shortcuts Death Spiral" (R1) results from time loss and bad outcomes raising
+          future deadline pressure. On the other hand, when quality control initiatives receive time, product quality
+          increases, so raising consumer confidence and happiness. This creates a good "Quality Investment Cycle" (R2),
+          therefore lessening the strain on next initiatives. Understanding these feedback loops and long-term
+          repercussions calls for a systems thinking perspective. Systems thinking helps leaders to see how each choice
+          affects quality, time, and future workload rather than responding with shortcuts to current deadline pressure.
+          Using systems thinking in real-world leadership helps to create a culture that celebrates long-term gains and
+          quality above hurried outputs. Leaders can set aside buffer time for tests, give sustainable planning first
+          priority, and coordinate groups toward common objectives. Understanding how short-term decisions affect the
+          whole system helps leaders to prevent burnout, lower rework, and guarantee both excellence and efficiency in
+          project results.
+        </p>
+      </div>
+    </section>
+
+    <script>
+      function showImage(id) {
+        // Hide all diagram sections
+        const sections = document.querySelectorAll('.diagram-section');
+        sections.forEach(section => section.classList.add('hidden'));
+
+        // Show the selected section
+        document.getElementById(id).classList.remove('hidden');
+      }
+
+      // Show the first diagram by default
+      document.addEventListener('DOMContentLoaded', function () {
+        showImage('img1');
+      });
+    </script>
+
+    <section id="engineeringdecisionexample" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">Engineering Decision Example</h2>
+      <p>
+        Changing manufacturing equipment, for example, can boost production. A manufacturing company modified its
+        production line to incorporate speedier, automated technology, aiming to meet rising customer demand and
+        increase throughput. Although daily output increased significantly, the choice had unexpected effects throughout
+        the system. More faulty goods reached consumers as the higher production rate overloaded the quality inspection
+        crew. Teams in logistics and warehouse operations also battled the higher demand, resulting in delayed shipments
+        and inventory mismanagement. If not considered using a systems thinking approach, an engineering decision
+        focused on one subsystem (such as production speed) can have adverse effects on linked areas, including quality
+        control, logistics, and customer satisfaction (Senge, 2006; Sterman, 2000). One such real-world example is
+        Boeing's 737 MAX production ramp-up. Boeing accelerated its production schedule to meet demand from a
+        competitive market. Made mainly from a production perspective, nevertheless, this choice affected regulatory
+        compliance, pilot training, and software validation downstream. Two deadly crashes and the worldwide grounding
+        of the 737 MAX fleet were caused in part by these errors. This emphasizes the need to employ systems thinking to
+        evaluate engineering decisions, thereby grasping more general consequences beyond the immediate subsystem
+        (Meadows, 2008; Gelles & Kitroeff, 2019).
+      </p>
+      <a href="assets/docs/Engineering Decision Example.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Downloadable PDF
+      </a>
+    </section>
+
+    <section id="leadershipcommunicationstylestatement" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">Leadership Communication Style Statement</h2>
+      <p>
+        As an engineering leader, I prioritize open-mindedness, collaboration, and adaptability to navigate complex,
+        multidisciplinary environments. I ensure clarity by using structured agendas, visual aids, and systems thinking
+        to align team understanding. I approach conflict as a growth opportunity, fostering psychological safety through
+        honest, supportive dialogue, inspired by models like Google’s Project Aristotle. My diverse technical background
+        enables me to adapt my communication style across audiences, applying emotional intelligence and empathy to
+        connect effectively with both technical and non-technical stakeholders.
+      </p>
+      <p>
+        For more check my
+        <a href="assets/docs/Leadership Communication.pdf" download
+          class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+          Leadership Communicative Style Statement
+        </a>
+      </p>
+    </section>
+
+    <section id="teammeetingagenda" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">Team Meeting Agenda</h2>
+
+      <p class="mb-4"><strong>Meeting Title:</strong> Weekly Engineering Team Check-In</p>
+      <p class="mb-4"><strong>Date & Time:</strong> [Date] – [Time]</p>
+      <p class="mb-4"><strong>Duration:</strong> 45 minutes</p>
+      <p class="mb-4"><strong>Meeting Facilitator:</strong> [Team Lead or Project Manager Name]</p>
+      <p class="mb-4"><strong>Meeting Objective:</strong> To review project progress, address roadblocks, realign team
+        priorities, and reinforce ownership of tasks.</p>
+
+      <h3 class="text-xl font-semibold mb-2">Agenda Structure</h3>
+      <table class="w-full table-auto border border-gray-300 mb-4">
+        <thead>
+          <tr class="bg-gray-100">
+            <th class="border px-4 py-2 text-left">Time</th>
+            <th class="border px-4 py-2 text-left">Topic</th>
+            <th class="border px-4 py-2 text-left">Lead/Owner</th>
+            <th class="border px-4 py-2 text-left">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="border px-4 py-2">0–5 min</td>
+            <td class="border px-4 py-2">Welcome and Recap of Previous Week</td>
+            <td class="border px-4 py-2">Team Lead</td>
+            <td class="border px-4 py-2">Key wins, challenges, and updates</td>
+          </tr>
+          <tr>
+            <td class="border px-4 py-2">5–20 min</td>
+            <td class="border px-4 py-2">Progress Updates by Team Members</td>
+            <td class="border px-4 py-2">All</td>
+            <td class="border px-4 py-2">Each member shares task status</td>
+          </tr>
+          <tr>
+            <td class="border px-4 py-2">20–30 min</td>
+            <td class="border px-4 py-2">Discussion on Roadblocks/Dependencies</td>
+            <td class="border px-4 py-2">Team Lead + Team</td>
+            <td class="border px-4 py-2">Open floor for blockers or support</td>
+          </tr>
+          <tr>
+            <td class="border px-4 py-2">30–40 min</td>
+            <td class="border px-4 py-2">Planning for Next Steps</td>
+            <td class="border px-4 py-2">Team Lead</td>
+            <td class="border px-4 py-2">Task realignment, ownership updates</td>
+          </tr>
+          <tr>
+            <td class="border px-4 py-2">40–45 min</td>
+            <td class="border px-4 py-2">Quick Feedback & Closing Remarks</td>
+            <td class="border px-4 py-2">All</td>
+            <td class="border px-4 py-2">Suggestions, questions, shout-outs</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 class="text-xl font-semibold mb-2">Action Items & Follow-Up</h3>
+      <ul class="list-disc list-inside">
+        <li><strong>Task Assigned:</strong> [Task Name] → [Owner] → [Due Date]</li>
+        <li><strong>Decision Made:</strong> [Brief Summary]</li>
+        <li><strong>Follow-Up Needed:</strong> [Responsible Person]</li>
+      </ul>
+
+      <a href="assets/docs/Team Meeting Agenda.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Team Meeting Agenda
+      </a>
+
+    </section>
+
+    <section id="teamfeedbackform" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">Team Feedback Form</h2>
+      <p class="mb-4">
+        This is a template form that is designed to help improve team communication, leadership, and collaboration.
+      </p>
+      <a href="assets/docs/Team Feedback Form.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Team Feedback Form
+      </a>
+    </section>
+
+    <section id="performancereviewcoaching" class="scroll-mt-20 bg-white shadow rounded-xl p-6 mt-8">
+      <h2 class="text-2xl font-semibold mb-2">Performance Review Coaching</h2>
+
+      <p class="mb-4">
+        <strong>Context:</strong><br>
+        In management, talking to someone about performance issues should be a chance to support development and build
+        confidence, never to bully. A coaching-type discussion assists underperforming employees to consider obstacles,
+        identify expectations, and re-establish their trajectory with the support required. This is in line with
+        contemporary management techniques to support emotional intelligence and ongoing improvement.
+      </p>
+
+      <blockquote class="border-l-4 border-blue-500 pl-4 italic text-gray-700">
+        “Thanks for coming in today. First and foremost, thanks for your loyalty to the team and for being willing to
+        take responsibility. I appreciate that. But I have seen some of your newer work either miss a deadline or arrive
+        below the level of quality we've established. I want to know what's going on with you, if you're overloaded with
+        workload, if you're unclear as to the expectations being placed upon you, or if something entirely different is
+        going on with you. This has nothing to do with discussion regarding discipline but is in regard to coaching. You
+        have the potential to grow and I'm committed to help you grow in the right ways. Let us establish some immediate
+        goals both you and I can achieve and touch base upon frequently. I know that with clearer direction and proper
+        support, you'll not only get back upon course but become an even better leader. This is just one step forward in
+        your growth and you're a key member of this team”.
+      </blockquote>
+
+      <a href="assets/docs/Performance Review Coaching Script.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Performance Review Coaching
+      </a>
+
+    </section>
+
+    <section id="careeradvancementplan" class="scroll-mt-20 bg-white shadow rounded-xl p-6 mt-8">
+      <h2 class="text-2xl font-semibold mb-2">Career Advancement Plan</h2>
+      <p>As a new leader in manufacturing and data engineering, my first 90 days will focus on integrating operational
+        efficiency with data-driven decision-making to build trust and drive quick improvements. I will begin by
+        assessing existing data pipelines and production workflows to identify inefficiencies, similar to how effective
+        leaders conduct early listening tours to uncover systemic issues and foster trust. I will engage
+        cross-functional teams, production managers, quality teams, and data engineers through one-on-one discussions to
+        align key performance indicators (KPIs) with organizational goals, creating an open and collaborative
+        environment that encourages innovation. Quick wins will include automating at least one manual reporting or
+        quality control process using Azure Data Factory or Databricks, inspired by industry best practices in
+        automation. To ensure transparency and real-time decision-making, weekly stand-ups and Power BI dashboards will
+        be implemented to monitor production quality and efficiency. Over the next 6 months to 3 years, my long-term
+        goals include achieving operational excellence through Lean Six Sigma principles, implementing predictive
+        maintenance models using IoT and Azure Machine Learning, mentoring engineers in Industry 4.0 technologies, and
+        leading large-scale digital transformation initiatives. To support this growth, I plan to earn Lean Six Sigma
+        Black Belt, CSMP, and Azure/Databricks certifications, pursue executive leadership programs, seek mentorship,
+        network with professional organizations, attend global industry events, and conduct quarterly self-assessments
+        to refine my leadership approach continuously.
+      </p>
+      <a href="assets/docs/Career_Advancement_Plan.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Career Advancement Plan
+      </a>
+    </section>
+
+    <section id="self-asessment&reflectionform" class="scroll-mt-20 bg-white shadow rounded-xl p-6 mt-8">
+      <h2 class="text-2xl font-semibold mb-2">Self-Assessment & Reflection</h2>
+      <p>The self-assessment form focuses on reviewing leadership strengths, identifying areas for improvement, tracking
+        progress toward set goals, and planning action steps for the next quarter. It emphasizes operational excellence,
+        cross-functional collaboration, mentoring, and data-driven decision-making. The form also highlights the need to
+        enhance strategic planning, conflict resolution, and financial management skills while outlining progress on
+        certifications, predictive maintenance, and mentorship goals. Upcoming priorities include completing
+        certifications, improving real-time monitoring with dashboards, networking through industry events, and
+        fostering innovation through collaborative workshops. It serves as a structured tool for continuous growth in
+        engineering leadership.
+      </p>
+      <a href="assets/docs/Self_Assessment_Reflection_Form.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Self-Assessment & Reflection Plan
+      </a>
+    </section>
+
+    <section id="mockperformanceevaluationtemplate" class="scroll-mt-20 bg-white shadow rounded-xl p-6 mt-8">
+      <h2 class="text-2xl font-semibold mb-2">Performance Evaluation</h2>
+      <p>The Performance Evaluation Template is a structured tool to assess a junior engineer’s quarterly
+        performance. Here is a Mock Performance Evaluation Form for assessing the junior enghineers
+      </p>
+      <a href="assets/docs/Mock_Performance_Evaluation_Template.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Mock Performance Evaluation Form
+      </a>
+    </section>
+
+    <section id="ethicaldilemmaresponse" class="scroll-mt-20 bg-white shadow rounded-xl p-6 mt-8">
+      <h2 class="text-2xl font-semibold mb-2">Ethical Dilemma Response</h2>
+      <p>
+        During concrete testing, I faced pressure to approve substandard blocks to meet deadlines. I refused, citing
+        safety and ethical standards. I proposed partial shipment and retesting, aligning with NSPE and Engineers
+        Ireland codes. My decision prioritized public welfare and reinforced the importance of integrity in engineering
+        leadership and manufacturing.
+      </p>
+      <a href="assets/docs/Ethical_Dilemma_Response_.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Ethical Dilemma Response
+      </a>
+    </section>
+
+    <section id="engineeringleadershipcodeofethics" class="scroll-mt-20 bg-white shadow rounded-xl p-6 mt-8">
+      <h2 class="text-2xl font-semibold mb-2">Engineering Leadership Code of Ethics</h2>
+      <p>
+        As an engineering leader, I commit to integrity, transparency, safety-first practices, respect for diverse
+        teams, fairness in decision-making, accountability, and continuous learning. These principles guide ethical
+        leadership, ensuring public welfare, fostering trust, promoting innovation, and upholding professional standards
+        in all aspects of engineering practice and organizational conduct.
+      </p>
+      <a href="assets/docs/Engineering_Leadership_Code_of_Ethics.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Engineering Leadership Code of Ethics
+      </a>
+    </section>
+
+    <section id="culturaladaptationreflection" class="scroll-mt-20 bg-white shadow rounded-xl p-6 mt-8">
+      <h2 class="text-2xl font-semibold mb-2">Cultural Adaptation Reflection</h2>
+      <p>
+        Adapting to U.S. engineering work culture involved embracing direct communication, punctuality, and individual
+        accountability. Compared to my collaborative and hierarchical background, the U.S. focus on initiative and
+        innovation required flexibility. This cultural shift enhanced my professional growth, teamwork, and ability to
+        contribute effectively in diverse, fast-paced engineering environments.
+      </p>
+      <a href="assets/docs/Cultural_Adaptation_Reflection.pdf" download
+        class="inline-block bg-blue-700 text-white px-4 py-2 rounded shadow hover:bg-blue-800">
+        Cultural Adaptation Reflection
+      </a>
+    </section>
+
+    <section id="outcome" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">Expected Outcome</h2>
+      <p>This project will showcase my readiness to lead. It blends technical, ethical, and leadership proficiencies
+        into one professional digital identity.</p>
+    </section>
+
+    <section id="contact" class="scroll-mt-20 bg-white shadow rounded-xl p-6">
+      <h2 class="text-2xl font-semibold mb-2">Résumé & Contact</h2>
+      <p>Download my résumé and connect with me below.</p>
+      <div class="mt-3 space-x-6">
+        <a href="your-resume-link.pdf" download class="text-blue-700 underline">Download Résumé</a>
+        <a href="https://linkedin.com/in/your-profile" target="_blank" class="text-blue-700 underline">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-blue-900 text-white text-center py-4">
+    <p>© 2025 Mohammad Gouse Moinuddin</p>
+  </footer>
+</body>
+
+</html>
